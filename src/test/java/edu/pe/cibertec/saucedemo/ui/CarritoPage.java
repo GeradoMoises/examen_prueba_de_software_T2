@@ -1,6 +1,5 @@
 package edu.pe.cibertec.saucedemo.ui;
 
-import net.serenitybdd.screenplay.playwright.Target;
 
 public class CarritoPage {
 
